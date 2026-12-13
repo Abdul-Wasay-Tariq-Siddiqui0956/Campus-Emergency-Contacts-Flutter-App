@@ -11,22 +11,20 @@ dependencies:
   flutter:
     sdk: flutter
 
+  # Dependencies (Sirf ek baar likhein)
   cupertino_icons: ^1.0.8
   shared_preferences: ^2.5.6
-  
-  # Lab 7 Packages
   share_plus: ^10.0.0
   flutter_local_notifications: ^17.2.2
-
-  # Lab 8 Package
   http: ^1.2.0
+  google_maps_flutter: ^2.6.0
+  geolocator: ^11.0.0
+  url_launcher: ^6.2.5
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
-  google_maps_flutter: ^2.6.0
-  geolocator: ^11.0.0
 
 flutter:
   uses-material-design: true
