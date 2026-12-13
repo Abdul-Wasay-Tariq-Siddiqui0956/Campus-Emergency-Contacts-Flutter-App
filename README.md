@@ -1,4 +1,3 @@
-# smiu_mobile_lab01
 
 A new Flutter project.
 
